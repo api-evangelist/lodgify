@@ -91,6 +91,35 @@ Which operations an agent can call, which act, and which need a human in the loo
 
 - [Lodgify Agentic Access](https://apis.io/agentic-access/lodgify/lodgify-agentic-access/)
 
+#### JSON Schema (18)
+
+The data models the API reads and writes.
+
+- [AvailabilityPeriod](https://apis.io/schemas/lodgify/lodgify-availability-period/)
+- [Booking](https://apis.io/schemas/lodgify/lodgify-booking/)
+- [BookingCreate](https://apis.io/schemas/lodgify/lodgify-booking-create/)
+- [BookingList](https://apis.io/schemas/lodgify/lodgify-booking-list/)
+- [DailyRate](https://apis.io/schemas/lodgify/lodgify-daily-rate/)
+- [KeyCodes](https://apis.io/schemas/lodgify/lodgify-key-codes/)
+- [PaymentLink](https://apis.io/schemas/lodgify/lodgify-payment-link/)
+- [PaymentLinkCreate](https://apis.io/schemas/lodgify/lodgify-payment-link-create/)
+- [Property](https://apis.io/schemas/lodgify/lodgify-property/)
+- [PropertyList](https://apis.io/schemas/lodgify/lodgify-property-list/)
+- [Quote](https://apis.io/schemas/lodgify/lodgify-quote/)
+- [RateSettings](https://apis.io/schemas/lodgify/lodgify-rate-settings/)
+- [RateUpdate](https://apis.io/schemas/lodgify/lodgify-rate-update/)
+- [Room](https://apis.io/schemas/lodgify/lodgify-room/)
+- [Thread](https://apis.io/schemas/lodgify/lodgify-thread/)
+- [Webhook](https://apis.io/schemas/lodgify/lodgify-webhook/)
+- [WebhookSubscribe](https://apis.io/schemas/lodgify/lodgify-webhook-subscribe/)
+- [WebhookUnsubscribe](https://apis.io/schemas/lodgify/lodgify-webhook-unsubscribe/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Lodgify Context](https://apis.io/jsonld/lodgify/lodgify-context/)
+
 #### Collections (7)
 
 Postman and Open Collection request collections.
@@ -102,6 +131,12 @@ Postman and Open Collection request collections.
 - [Lodgify Public Availability Properties API](https://apis.io/collections/lodgify/open-lodgify-properties-api/)
 - [Lodgify Public Availability Rates & Quotes API](https://apis.io/collections/lodgify/open-lodgify-rates-quotes-api/)
 - [Lodgify Public Availability Webhooks API](https://apis.io/collections/lodgify/open-lodgify-webhooks-api/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Lodgify API Rules](https://apis.io/rules/lodgify/lodgify-rules/)
 
 #### Security (2)
 
@@ -134,23 +169,30 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 - [Website](https://www.lodgify.com)
 - [Documentation](https://docs.lodgify.com)
+- [Getting started](https://docs.lodgify.com/docs/getting-started-1)
+- [Pricing](https://www.lodgify.com/pricing/)
+- [Support](https://help.lodgify.com/hc/en-us)
 - [Blog](https://www.lodgify.com/blog/feed/)
+- [Security](https://www.lodgify.com/security/)
+- [Terms of service](https://www.lodgify.com/terms/)
+- [Privacy policy](https://www.lodgify.com/privacy/)
 - [GitHub](https://github.com/lodgify)
+- [Status](https://status.lodgify.com/)
 
 ## API Evangelist rating
 
-**Kin Score 28.0** — thin · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 29.8** — thin · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 66.1 |
-| Contract quality | 54.2 |
-| Contract governance | 0.0 |
-| Operational transparency | 7.9 |
+| Contract quality | 59.0 |
+| Contract governance | 13.6 |
+| Operational transparency | 9.5 |
 | Developer ergonomics | 32.1 |
-| Access clarity | 7.9 |
+| Access clarity | 6.4 |
 
-**Agent readiness 17.9** — agent-aware
+**Agent readiness 23.9** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -160,7 +202,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | MCP Server | — |
 | Auth Clarity | bearer (partial credit) |
 | Idempotency | — |
-| Error Semantics | — |
+| Error Semantics | verified |
 | OpenAPI Examples | — |
 | Rate Limit Signal | derived (partial credit) |
 | Event Surface Described | — |
@@ -173,8 +215,15 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | — |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 11.8** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 5.9** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/lodgify/](https://apis.io/providers/lodgify/).
 
